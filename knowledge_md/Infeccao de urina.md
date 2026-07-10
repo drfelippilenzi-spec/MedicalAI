@@ -1,0 +1,9 @@
+# Infeccao de urina
+
+USO ORAL
+
+BACTRIM COMP 400 mg + 80 mg ---1 CX 14 COMP
+
+TOMAR 1 COMP 12/12H 7 DIAS
+
+CID N39.0
